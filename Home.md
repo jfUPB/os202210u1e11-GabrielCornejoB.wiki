@@ -23,10 +23,19 @@ Imágenes de como se vería la memoria a la hora de crear una EventList y adicio
 
 ### Adicionamos otro evento
 <img width="400" alt="AddEvent" src="https://user-images.githubusercontent.com/60531343/153629351-7ed1a2be-7572-4da2-9107-4c7be105d0cc.png">
+
+***
+
 ### Eliminamos un evento
 <img width="394" alt="RemoveEvent" src="https://user-images.githubusercontent.com/60531343/153629394-f0c26713-ee96-4555-b12e-66b08289354a.png">
+
+***
+
 ### Eliminamos el ultimo evento
 <img width="400" alt="RemoveEventLast" src="https://user-images.githubusercontent.com/60531343/153629419-31941d0b-6e0d-41c3-9d44-aaf04b0ad718.png">
+
+***
+
 ### Estado final de la EventList vacía
 <img width="406" alt="emptyList" src="https://user-images.githubusercontent.com/60531343/153629443-4ec803e0-9e59-4f9e-a67b-3712c18ff85c.png">
 
