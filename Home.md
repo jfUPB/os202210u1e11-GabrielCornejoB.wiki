@@ -1,4 +1,3 @@
 # Sustentación parcial 1 Sistemas operativos
-En proceso
 
-![](https://media.istockphoto.com/photos/3d-penguin-student-in-hard-hat-picture-id483660935?s=612x612)
+### ¿Cómo se comporta la lista y los eventos cada que se realiza una operación?
