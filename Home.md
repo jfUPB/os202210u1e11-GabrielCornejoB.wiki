@@ -10,6 +10,9 @@ En el stack irán todos los elementos que tenemos dentro de las funciones, estos
 * Variables tipo String, int, char, etc...
 * Eventos temporales creados para hacer comparaciones o iterar en la lista
 
+***
+
+
 Imágenes de como se vería la memoria a la hora de crear una EventList y adicionar y remover eventos a la misma.
 ### Creación de la EventList
 <img width="401" alt="CreateEventList" src="https://user-images.githubusercontent.com/60531343/153629306-c0f6dafe-ae4e-4097-a51c-e7a6fad43efe.png">
