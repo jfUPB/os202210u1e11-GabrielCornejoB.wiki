@@ -17,6 +17,7 @@ Imágenes de como se vería la memoria a la hora de crear una EventList y adicio
 ### Creación de la EventList
 <img width="401" alt="CreateEventList" src="https://user-images.githubusercontent.com/60531343/153629306-c0f6dafe-ae4e-4097-a51c-e7a6fad43efe.png">
 
+
 ***
 
 ### Adicionamos un evento
@@ -42,4 +43,8 @@ Imágenes de como se vería la memoria a la hora de crear una EventList y adicio
 ### Estado final de la EventList vacía
 <img width="406" alt="emptyList" src="https://user-images.githubusercontent.com/60531343/153629443-4ec803e0-9e59-4f9e-a67b-3712c18ff85c.png">
 
+***
 
+Profe se me había olvidado ponerte el output de valgrind, este cambio lo estoy colocando el domingo, te lo anexo a continuación:
+
+[Parcial1_output_valgrind.txt](https://github.com/jfUPB/os202210u1e11-GabrielCornejoB/files/8055636/Parcial1_output_valgrind.txt)
